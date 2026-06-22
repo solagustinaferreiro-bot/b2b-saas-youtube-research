@@ -1,0 +1,446 @@
+00:00:00 - Hey there, Dan Martell here,
+00:00:01 serial entrepreneur, investor
+and creator of SaaS academy.
+00:00:03 In this episode, I'm gonna share with you
+00:00:04 how to build a strong team
+for your SaaS business.
+00:00:08 This means that you are working less
+00:00:11 but getting way more done.
+00:00:12 Or at least working on
+higher-leverage stuff,
+00:00:15 and be sure to say to the end
+00:00:15 where I'm gonna share with you
+00:00:16 how to get access to my high-octane team,
+00:00:19 outline the six core functions
+of your SaaS business
+00:00:23 and these specific core
+strategies that you need
+00:00:25 to be holding your
+leadership team accountable.
+00:00:28 Let's get into it.
+00:00:29 (upbeat percussive music)
+00:00:42 Building teams is probably one
+00:00:43 of my favourite topics to share on,
+00:00:46 because I really believe
+that we build the people,
+00:00:48 and the people build the business.
+00:00:50 But when we're starting off,
+00:00:51 and we're that solo entrepreneur,
+00:00:52 we're really trying to hire our first
+00:00:54 maybe support person or another developer,
+00:00:57 whatever it is.
+00:00:58 It's really tough to understand
+00:00:59 how does the big picture look.
+00:01:00 And I know when I started my
+company Spheric when I was 24,
+00:01:04 that was a frustrating part.
+00:01:06 I felt like I was always
+carrying the weak people.
+00:01:09 I had some great people,
+00:01:10 but we grew to about 30
+people in four years.
+00:01:13 I was carrying way too
+many people on my back,
+00:01:15 I was working 100 hours a week,
+00:01:17 and it was really frustrating.
+00:01:19 Even though we had an incredible outcome,
+00:01:21 exiting that business and
+making me financially wealthy,
+00:01:26 I feel super blessed for that experience.
+00:01:28 I went on to find a different
+path, a different strategy,
+00:01:32 and moving to San Francisco,
+00:01:33 building my company Flowtown
+with my co-founder Ethan.
+00:01:36 Scaling that company was
+dramatically a different experience
+00:01:39 in regards to just quality of life,
+00:01:42 leverage of my time and the
+people that I surrounded myself.
+00:01:45 And then after that,
+00:01:46 building another venture-backed
+company, Clarity,
+00:01:48 raising 1.6 million, scaling that company
+00:01:51 to 20 people in the first year,
+00:01:52 that was way easier.
+00:01:56 Over the years, I've just collected
+00:01:57 a bunch of different strategies
+00:01:59 that's allowed me to go
+from just frustrating
+00:02:02 people side of the business
+00:02:03 to a point now where today,
+00:02:05 every team I'm involved in,
+00:02:06 the executive leadership team,
+00:02:08 all the way down to the front line people.
+00:02:10 They are incredible folks,
+00:02:12 and there's a very specific
+process ensuring that happens,
+00:02:15 and that's what I'm gonna
+share with you, today.
+00:02:17 Number one, buy back time.
+00:02:19 I coach very high-performing founders.
+00:02:21 Some of my clients are doing 150 million
+00:02:23 in annual recurring revenue
+in their B2B SaaS businesses.
+00:02:26 These are high-performers,
+00:02:28 and one of the strategies
+that I teach them,
+00:02:30 all the way down to
+folks that are still just
+00:02:33 you know, 10K a month trying
+to get things built out,
+00:02:36 is the idea of buying back time.
+00:02:38 Most people hire under the context
+00:02:41 of just adding capacity.
+00:02:42 I need to hire a developer,
+00:02:43 I need to hire a marketing person,
+00:02:45 I need to hire a sales person, et cetera.
+00:02:46 We're just adding capacity to our team.
+00:02:48 What I encourage my clients to do is,
+00:02:51 it's still adding capacity,
+00:02:52 but it's the lens that we're looking
+00:02:54 through those hires, from,
+00:02:56 is the idea of I'm looking at my calendar
+00:02:59 and I'm buying back time off my calendar.
+00:03:00 So, whatever you're doing,
+00:03:01 especially if you're a founder,
+00:03:03 you're probably wearing many hats.
+00:03:05 You wanna figure out
+where's the lowest value,
+00:03:08 highest time suck work
+that you should be hiring
+00:03:13 to backfill, buy back that time
+00:03:15 to get more leverage with your time.
+00:03:17 So, it's not to say that
+it's demeaning work,
+00:03:19 it's less work,
+00:03:20 but at the end of the day,
+00:03:22 it's where we wanna buy back our time
+00:03:24 to do higher-value,
+higher-leverage things,
+00:03:27 typically around
+revenue-generating activities.
+00:03:30 That's number one.
+00:03:31 Number two, follow workflow.
+00:03:34 The idea of workflow,
+if you think about it,
+00:03:36 every business, and I talk
+about growth engines often,
+00:03:39 especially my A.C.E.S. Growth Engine,
+00:03:41 Attract Convert Expand Scale.
+00:03:43 That engine is all about the workflow,
+00:03:47 the process of building
+a software company.
+00:03:50 In software, there's six core functions.
+00:03:53 High level things like
+product engineering,
+00:03:56 marketing, customer success,
+sales, ops and admin,
+00:03:59 that we wanna focus on.
+00:04:00 We wanna understand that at scale,
+00:04:02 when we build our teams,
+00:04:04 we're gonna have no more, ideally,
+00:04:06 than six to seven direct reports.
+00:04:08 Maybe you have 12 right now,
+00:04:10 because you have a 12-person team
+00:04:11 and you haven't been
+able to start offloading
+00:04:14 some of those direct reports,
+00:04:15 but at scale, doesn't matter if you're...
+00:04:17 One of my mentors grew his company
+00:04:19 to 5000 employees in four years.
+00:04:21 A company called Uber.
+00:04:24 It doesn't matter if
+you're 5000 employees,
+00:04:26 you're always gonna typically
+00:04:27 have six to seven direct reports,
+00:04:29 and it works the same as you're scaling,
+00:04:31 so that you understand how
+to follow the workflow.
+00:04:33 Where is the bottlenecks
+in that engine of growth,
+00:04:38 or building the product,
+00:04:40 or getting the product
+in front of the customer,
+00:04:41 and how to we backfill and hire people
+00:04:44 to really own that area of the business.
+00:04:46 And they don't always have to
+be when you're starting off,
+00:04:47 like super senior people,
+00:04:49 they just have to be anointed
+and given accountability
+00:04:53 so that they know hey,
+00:04:54 I'm in charge of this
+area of the business,
+00:04:56 and you can start looking
+at where are the gaps,
+00:04:58 where are you missing people to increase
+00:05:00 that throughput through that workflow?
+00:05:02 Number three, set the roles.
+00:05:04 One of the biggest wastes in company
+00:05:07 when it comes to people
+building the structure
+00:05:10 is lack of accountability
+00:05:12 or even just awareness of
+who's accountable for what.
+00:05:14 I'm gonna highly encourage that you
+00:05:16 think of those six core functions,
+00:05:18 kind of map everybody to it,
+00:05:20 and really just ask everybody on team,
+00:05:21 what are the areas of the business
+00:05:23 you feel 100% accountable to?
+00:05:24 If you had to give me
+four to seven things,
+00:05:28 processes, output, et cetera,
+00:05:31 outcomes that you're accountable for,
+00:05:33 what would those be?
+00:05:34 And just putting that on a grid.
+00:05:36 It's called an
+Accountability Chart, right?
+00:05:38 It's kind of like an org chart,
+00:05:39 but it's more about who owns what, right?
+00:05:42 By having that, I will tell you,
+00:05:44 it will be in value in regards
+00:05:45 to quickly making decisions,
+00:05:47 allowing new people, this is a big one,
+00:05:49 every new person that joins my teams,
+00:05:51 they have to be aware of
+the accountability chart
+00:05:53 so that if there's issues,
+00:05:54 they know exactly who to go directly to
+00:05:56 to get that issue resolved, right?
+00:05:58 They have the information of like,
+00:06:01 if I have a marketing idea,
+00:06:02 I can share it with this person.
+00:06:03 If I have a sales tweak,
+00:06:04 I can share it with this person.
+00:06:05 Too often in businesses,
+00:06:07 people are really aware
+of their immediate teams,
+00:06:10 they don't really know what does Mark do
+00:06:12 in that department, right?
+00:06:13 Having this ability to check this grid,
+00:06:16 this structure of who owns what,
+00:06:18 who's accountable for...
+00:06:20 Most importantly, who is DRI,
+00:06:22 Direct Responsible Individual.
+00:06:25 Regardless of who's doing what,
+00:06:26 there always should be one
+person that's DRI on a project.
+00:06:30 That accountability chart
+will help you get clear on it.
+00:06:34 Number four, revise over time.
+00:06:37 The way I think about it,
+00:06:38 it's a two by two matrix.
+00:06:39 You've got a quadrant.
+00:06:40 On the bottom axis, the x-axis,
+00:06:42 you have the values that the people...
+00:06:45 Do they embody the values
+of our organisation?
+00:06:47 If you don't have values
+set out, start there.
+00:06:49 But if you have values,
+00:06:51 or you just know that people work well
+00:06:53 with the rest of the team,
+00:06:54 that's on the x-axis.
+00:06:55 On the y-axis, I want you to put skills.
+00:06:58 People that you feel
+have really strong skills
+00:07:01 for that role in the business.
+00:07:03 What you end up doing is you have a grid
+00:07:05 and you have people that have
+high skills, high values,
+00:07:09 those are your A players,
+00:07:10 you need to make sure you're
+talking to them frequently,
+00:07:12 and making sure that they're retained.
+00:07:13 Compensation, all that stuff,
+00:07:14 they're the people you
+need to pay attention to.
+00:07:16 The other ones that are kind of like,
+00:07:18 if the grid's like this,
+00:07:20 that are kind of like below there,
+00:07:22 or over here, and there,
+00:07:24 those people need to be coached into that.
+00:07:27 They might have high skill,
+00:07:28 they're incredibly talented but
+from a values point of view,
+00:07:30 they're horrible.
+00:07:31 Well, I'm assuming you wouldn't
+00:07:32 let people like that stick around,
+00:07:33 but let's just say they
+just don't really embody
+00:07:36 some of the core values that you set out.
+00:07:38 Coach them up.
+00:07:39 Those two quadrants need to be coached up
+00:07:41 into high skills, high values.
+00:07:44 The folks in the bottom corner, okay?
+00:07:46 You know who they are.
+00:07:47 You can do this as an executive team,
+00:07:48 you can say hey, let's draw this grid,
+00:07:50 this quadrant, this Dan
+guy shared the strategy.
+00:07:54 Have your team do it and compare notes.
+00:07:57 Whoever's in that bottom quadrant,
+00:07:58 you've got 60 days to transition
+them out of your business.
+00:08:02 60 days is the most amount of time.
+00:08:04 If I gave you 90, you don't need 90.
+00:08:06 You don't need to be reactive,
+00:08:07 but you've got 60 days to
+say we need to hire somebody,
+00:08:11 we need to backfill, we need
+to document their process,
+00:08:12 they gotta be moved out of the company.
+00:08:14 Why?
+00:08:14 They don't have the skill,
+00:08:16 they don't embody the values,
+00:08:17 and at the end of the day,
+00:08:19 there is probably an incredible company
+00:08:21 where they can rock at,
+00:08:23 they can be a rock star,
+00:08:24 and it's just not going to be yours,
+00:08:25 based on the way you've structured things,
+00:08:27 and that's totally fine.
+00:08:28 But they just can't
+stay on the team, okay?
+00:08:30 It's hard to say big
+circle, they gotta go.
+00:08:33 If you do that, at least every six months,
+00:08:35 that's my process.
+00:08:37 Every six months, you evaluate
+and you make adjustments.
+00:08:40 You'll never run into an issue
+00:08:42 where somebody totally lets you down,
+00:08:43 there's a critical failure
+00:08:45 because there was an under-performer,
+00:08:46 you have somebody that's rude,
+00:08:48 especially on the values side,
+00:08:49 that's rude to other
+A players on your team
+00:08:51 and they quit because of that person.
+00:08:53 I don't care how skilled somebody is,
+00:08:54 if they do not follow
+the values over time,
+00:08:58 it risks me losing my A players,
+00:09:00 and that, to me, is too critical.
+00:09:01 If you do that every six months,
+00:09:03 you'll never run into those issues.
+00:09:04 Number five, make hard decisions.
+00:09:07 Look, I'm bringing this up again,
+00:09:08 because I know you know
+who those people are
+00:09:11 that have to bounce on your team.
+00:09:12 I know you know who they are.
+00:09:13 They're the folks that
+you're micro-managing.
+00:09:16 The people that you argue with
+00:09:18 when you're getting an update,
+00:09:19 because they're always
+talking about busywork
+00:09:21 but nothing's actually getting done.
+00:09:24 They're the ones that keep coming up
+00:09:25 for causing conflicts or
+not responding to things
+00:09:27 or not managing their time properly.
+00:09:28 Whatever it is, you know
+who those people are,
+00:09:31 and I'm going to challenge
+you 100% straight up,
+00:09:35 hopefully I can convince you,
+00:09:37 that removing those people from the team,
+00:09:40 creating the whole amongst your team,
+00:09:42 to have to fill it,
+00:09:43 because if you don't remove them,
+00:09:45 then there's no vacuum,
+00:09:46 there's no need to fill it,
+00:09:47 there's no need to prioritise
+getting that job posting,
+00:09:50 sourcing new candidates,
+00:09:51 going through the recruiting
+process, et cetera.
+00:09:53 There's no need to prioritise that,
+00:09:54 and you're being incredibly
+selfish to that person
+00:09:58 because they're not
+gonna be allowed to shine
+00:10:00 and spread their wings in a company
+00:10:02 where they can be world class,
+00:10:03 because you are too
+self-centered and selfish,
+00:10:08 and that's really what it comes down to,
+00:10:09 to let them move on,
+00:10:10 because you don't want it to hurt
+00:10:12 or frustrate you and your business.
+00:10:14 So, it's not even about your business
+00:10:16 in many of the cases,
+00:10:17 it's just easier to keep them around,
+00:10:19 and that's selfish for them,
+00:10:21 and it's the wrong thing for your team.
+00:10:24 You know who those people are.
+00:10:26 I want you to have that
+tough conversation,
+00:10:28 make a hard decision,
+00:10:29 and build the plan, 60 days at the max,
+00:10:32 but honestly, if you know they'll go
+00:10:34 and there's no impact to your business,
+00:10:36 let them go on a Friday, okay?
+00:10:37 I have a whole video,
+00:10:39 you can go find on my YouTube channel,
+00:10:40 on how to let people go,
+00:10:42 do it on a Friday.
+00:10:43 Don't do it on a Monday.
+00:10:45 That'll give them time to calm down.
+00:10:46 You can really do right by them,
+00:10:48 but make the hard decision.
+00:10:49 So quick recap, how to build a strong team
+00:10:52 for your SaaS company.
+00:10:53 Number one, buy back time.
+00:10:55 Number two, follow the workflow.
+00:10:57 Number three, set the roles.
+00:10:59 Four, revise over time,
+00:11:01 and five, make that hard decision.
+00:11:04 As I mentioned at the
+beginning of this episode,
+00:11:06 I want to share with you
+an exclusive resource
+00:11:08 called the High Octane Team Technique.
+00:11:10 In it, I have a very structured planner
+00:11:12 that you can use to kind of map
+00:11:14 where you're at as a CEO and founder,
+00:11:16 and the six core
+functions of the business.
+00:11:18 Specifically, the four
+outcomes that are required
+00:11:22 by your executive leadership team.
+00:11:24 Those four are quick-recapped,
+00:11:25 they're all covered in the download.
+00:11:26 You click the link below to get a copy.
+00:11:28 It is strategy, delivery,
+systems, and reporting.
+00:11:32 I dive into those and
+those core functions,
+00:11:35 and then within that, I
+even give you a worksheet
+00:11:37 you can use to upgrade your team.
+00:11:39 Identify the weaknesses,
+00:11:41 talk through the strategies,
+00:11:42 and also, be clear on the metrics
+00:11:44 that you're holding them accountable to.
+00:11:46 That is typically what's missing
+00:11:48 for you as a leader to
+feel more comfortable
+00:11:49 with the performance of a team member,
+00:11:51 and it gets everybody on the same page.
+00:11:53 You click the link below to get your copy.
+00:11:55 If you like this video,
+00:11:56 be sure to smash that like button,
+00:11:58 subscribe to my channel.
+00:11:59 If there's anybody you think this video
+00:12:00 could serve directly,
+00:12:01 feel free to share it with them.
+00:12:03 As per usual, I'm gonna challenge you
+00:12:04 to live a bigger life
+and a bigger business,
+00:12:05 and I'll see you next Monday.
+00:12:07 (Dan singing)

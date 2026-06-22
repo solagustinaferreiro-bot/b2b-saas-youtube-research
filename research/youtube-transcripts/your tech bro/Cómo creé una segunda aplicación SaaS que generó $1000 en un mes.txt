@@ -1,0 +1,347 @@
+00:00:00 around a month ago I built and launched
+00:00:01 a second SAS product and in the past
+00:00:03 month it generated a little bit over
+00:00:05 $1,000 of Revenue and in this video I'm
+00:00:07 going to talk about what I built how I
+00:00:09 built it and how I marketed it and last
+00:00:10 but not least I'm going to talk a little
+00:00:11 bit about my logic of why I'm trying to
+00:00:13 grow two SAS products at the same time
+00:00:15 instead of focusing solely on growing
+00:00:17 one and making it the best that it can
+00:00:19 possibly be so let's get into it all
+00:00:20 right so the app that I'm building is
+00:00:22 called perfect interview. and it's
+00:00:24 essentially an AI powered interview
+00:00:26 prepping tool the way that it works is
+00:00:28 that people can upload a job description
+00:00:31 as well as any of their resume their
+00:00:33 cover letters any document that has
+00:00:35 details about the previous work
+00:00:36 experience and then what we do then is
+00:00:38 we generate unlimited practice questions
+00:00:40 for them to practice and answer
+00:00:42 themselves and then when the user
+00:00:43 answers and practices with these mock
+00:00:44 interview questions we generate feedback
+00:00:46 for them pros and cons what went well
+00:00:48 what didn't went well we can also do AI
+00:00:50 powered answers for them to generate
+00:00:51 within one click of a button a really
+00:00:54 strong answer to any interview question
+00:00:55 out there and then we also have a mock
+00:00:56 interview feature which lets people chat
+00:00:58 back and forth with an AI powered
+00:01:00 interviewer to actually practice
+00:01:02 answering questions in a real life job
+00:01:04 interview scenario and afterwards they
+00:01:05 can review their entire performance the
+00:01:07 questions that they were asked what went
+00:01:08 well what didn't go well essentially if
+00:01:10 you're a software engineer and you're
+00:01:11 watching this video you're pretty
+00:01:12 familiar with leite code we're
+00:01:13 essentially creating a elite code
+00:01:15 experience for any job out there in the
+00:01:17 world now real ones no the real ones
+00:01:19 that have been following my channel for
+00:01:20 a very long time at least like a year
+00:01:22 know that I actually launched this exact
+00:01:24 tool roughly one year ago in this video
+00:01:27 right here building my new app in 30
+00:01:28 days so I launched this app around a
+00:01:30 year ago but then we ended up shutting
+00:01:32 it down I think in May of 2024 so now we
+00:01:35 revived it and we're actually very very
+00:01:36 excited to build this out again and I'm
+00:01:38 going to be honest do my co-founder
+00:01:39 mingbang duck on social media did we
+00:01:41 have a really good reason as to why we
+00:01:43 shut the app down no we didn't I think
+00:01:44 we just got bored with it we were like
+00:01:46 oh it's not the mission we want to
+00:01:47 strive for helping people get into jobs
+00:01:50 that's not what we believe in man we
+00:01:51 want to help people get out of corporate
+00:01:53 America and build their own things but
+00:01:54 now we realize what the hell that's dumb
+00:01:56 as hell there's a huge demand for this
+00:01:58 type of tool and we just said nah I
+00:01:59 don't want it it's not that deep bro
+00:02:01 I've always been a proponent of saying
+00:02:02 that being Missi driven is kind of a
+00:02:04 privilege because often times it's very
+00:02:06 hard to be Mission driven because you
+00:02:07 need to make some money to make a living
+00:02:08 that's why we realized that for now we
+00:02:10 are going to put all ego aside we shut
+00:02:12 this app down for no good reason and we
+00:02:14 decided to revive it and another reason
+00:02:16 as to why we decided to revive it is
+00:02:18 because internally within my co-founder
+00:02:20 and I we have a saying that we often say
+00:02:22 about men lie women lie but numbers do
+00:02:24 not lie and when we looked at the
+00:02:26 numbers of what perfect interview. a one
+00:02:29 year ago was doing there was such a
+00:02:30 strong business well not like a crazy
+00:02:32 crazy strong business but there is so
+00:02:34 much potential so much demand from the
+00:02:36 market that wanted to come out and use
+00:02:38 this product number one let's go to our
+00:02:39 search engine optimization page so you
+00:02:41 can see that even one year ago right you
+00:02:43 can see that we stopped like I said we
+00:02:45 stopped working on this school maybe
+00:02:47 around May of 2024 this is which is
+00:02:49 right here and we literally did nothing
+00:02:51 but we did a little bit of search engine
+00:02:52 optimization and even though we didn't
+00:02:54 even have a functioning website we were
+00:02:56 getting like hundreds of Impressions
+00:02:58 every single day tens or 20 20 to 30
+00:03:00 clicks a day look look at this 33 clicks
+00:03:02 57 clicks every single day even though
+00:03:04 we had a nonfunctioning app essentially
+00:03:06 shut down so we looked at the numbers
+00:03:08 were like oh wao we had an SEO strategy
+00:03:10 that was lowkey kind of working and then
+00:03:13 on top of that my co-founder mang Ming
+00:03:14 Doug who manages all the social media
+00:03:16 for our product every single week
+00:03:17 multiple times a week he would
+00:03:18 constantly get DMS or emails saying Hey
+00:03:21 where's perfect interview can I try out
+00:03:22 the product where'd it go and every
+00:03:24 single time he'd be like sorry we don't
+00:03:25 really use perfect interview anymore we
+00:03:27 kind of shut it down so we realized whoa
+00:03:29 whoa whoo there's so much latent demand
+00:03:31 for this product it was so dumb of us to
+00:03:33 ever even shut it down in the first
+00:03:35 place because there is literally
+00:03:36 customers coming to our website sliding
+00:03:38 in our DM sliding into our email inbox
+00:03:39 being like hey can I use this tool so we
+00:03:42 were just like the numbers are not lying
+00:03:43 we decided to pick it back up again and
+00:03:45 you can see here this is the revenue my
+00:03:46 stripe page got that sweet sweet $1,100
+00:03:49 of gross volume per month this is the
+00:03:51 previous month yeah it's the month to
+00:03:53 date so it's the month of February right
+00:03:55 now and that's why we decided to revive
+00:03:56 this product that we shut down
+00:03:57 originally a year ago and now you can
+00:03:59 see our search engine optimization
+00:04:00 efforts are coming back stronger than
+00:04:02 ever definitely plan to make a video on
+00:04:03 this strategy sometime in the future
+00:04:04 make sure to subscribe if you want to
+00:04:06 see that video whenever I drop it but
+00:04:07 the numbers are just looking too good
+00:04:09 and that's why we decided to revive the
+00:04:10 product that we shut down almost one
+00:04:12 year ago to date in terms of how I
+00:04:14 marketed this sash product once again it
+00:04:16 is a Duo I have a co-founder who is the
+00:04:18 sole marketer for all of our products
+00:04:20 and I'm the sole developer for all of
+00:04:21 our products and all of the marketing is
+00:04:23 handled by my co-founder and maybe one
+00:04:24 day I'll make a video with him to get a
+00:04:26 deeper breakdown about his approach to
+00:04:28 marketing SAS products but in in the end
+00:04:30 basically our two marketing channels are
+00:04:32 search engine optimization and organic
+00:04:34 social media hosting at the end of the
+00:04:35 day we know that our marketing Edge our
+00:04:37 marketing competitive Advantage is in
+00:04:40 making organic social media content and
+00:04:42 that's what my co-founder does as you
+00:04:43 can see we have an account that has
+00:04:45 13,000 followers funny enough this is
+00:04:47 the same account we had like a year ago
+00:04:49 and then we just kind of revived it and
+00:04:50 it's been going pretty well but he just
+00:04:52 makes funny videos that talk about
+00:04:54 getting a job interviewing all that
+00:04:56 stuff and as you can see we have some
+00:04:57 very performances some like 16 000 views
+00:05:00 3,000 views 53,000 views all that stuff
+00:05:03 and we also post on Tik Tok as well
+00:05:05 where we also similarly have like 100k
+00:05:06 view videos th000 view videos 8,000 view
+00:05:09 videos there's a wide range of
+00:05:10 performance on how the videos do well
+00:05:12 but at the end of the day that doesn't
+00:05:13 really matter for us because we know
+00:05:15 that we are just going to post a video
+00:05:16 every single day no matter what to
+00:05:17 market the product and that's literally
+00:05:19 all we do and outside of that we do a
+00:05:21 little bit of search engine optimization
+00:05:22 as well I believe I showed you guys that
+00:05:24 earlier the search engine optimization
+00:05:26 page and then in terms of our search
+00:05:27 engine optimization marketing strategy
+00:05:29 as you see it's going pretty well we're
+00:05:31 getting some good Impressions and we're
+00:05:33 getting some good clicks right now maybe
+00:05:34 I'll plan to make a video in the future
+00:05:36 with a more in-depth breakdown of what
+00:05:38 my search engine optimization strategy
+00:05:40 is it's a little early I don't want to
+00:05:41 reveal it right now just because I want
+00:05:42 to have more data that it really is
+00:05:44 effective and it does work but I do
+00:05:46 think having this combination of organic
+00:05:48 social media as well as search engine
+00:05:50 optimization is very very powerful
+00:05:52 because with Organic social media by
+00:05:53 default people are going to be searching
+00:05:55 for your product perfect interview on
+00:05:57 the internet online Google search or
+00:05:58 something so then you're already getting
+00:06:00 free search queries in there and I think
+00:06:02 that helps boost up your search results
+00:06:04 on Google's algorithms on the Google
+00:06:06 search page or any other search engines
+00:06:07 page as well so I really do think in the
+00:06:09 end this is all I'm really going to
+00:06:10 focus on right now it's largely going to
+00:06:12 be organic social media posting and
+00:06:14 largely going to be focused on search
+00:06:15 engine optimization maybe sometime in
+00:06:17 the future we'll dive into some more
+00:06:19 affiliate marketing schemes or something
+00:06:20 like that but for now all we did in this
+00:06:22 first month was just pure search engine
+00:06:24 optimization and organic social media
+00:06:26 and arguably the organic social media
+00:06:28 posting is what has led us to to the
+00:06:29 most amount of customers instead of
+00:06:31 search engine optimization primarily
+00:06:33 because search engine optimization is a
+00:06:34 much longer term play it takes a longer
+00:06:36 time like multiple months maybe up to a
+00:06:38 year to see really fruitful results come
+00:06:40 into play now last but not least I want
+00:06:42 to talk about what exactly my logic is
+00:06:44 with trying to grow two s products at
+00:06:46 the same time instead of just focusing
+00:06:47 in on one if you read or listen to any
+00:06:49 like business podcast business
+00:06:51 entrepreneurial advice they'll probably
+00:06:52 say you're way better off focusing 1
+00:06:54 billion per on one single idea and
+00:06:57 trying to grow it into the best idea and
+00:06:58 best business it can possibly be and I
+00:07:00 don't think that's incorrect I've said
+00:07:02 on this channel multiple times in the
+00:07:03 past and I still feel this way right now
+00:07:04 but my dream has always been and it
+00:07:06 still is to have a portfolio of apps
+00:07:09 almost like a software holding company
+00:07:10 where there's a parent company and in
+00:07:12 this parent company there are a bunch of
+00:07:14 other children apps that roll up into
+00:07:15 this one giant paring company that
+00:07:17 myself and my co-founder manage and own
+00:07:19 and launching perfect interview is that
+00:07:21 first step of creating this portfolio of
+00:07:23 apps that roll up into the software
+00:07:25 holding company now not going to lie it
+00:07:27 definitely has its Fair bit of
+00:07:28 challenges context switching from one
+00:07:30 app to the other from Monty into perfect
+00:07:32 interview. a especially the fact that
+00:07:34 I'm the sole developer for both of these
+00:07:36 apps and same with my co-founder Andrew
+00:07:37 who is the soul marketer for both of
+00:07:39 these apps as well but at the end of the
+00:07:41 day the number one thing I've realized
+00:07:42 about consuming way too much like hustle
+00:07:44 porn work entrepreneurship advice is the
+00:07:47 fact that there's no one right answer
+00:07:48 and there are multiple ways of doing one
+00:07:50 single thing and achieving a single goal
+00:07:52 one thought process of trying to build
+00:07:53 and scale a business is by going 100%
+00:07:56 all in on one effort and trying your
+00:07:58 best every single day to grow it as big
+00:07:59 as you possibly can be and then on the
+00:08:01 other side of the spectrum is taking a
+00:08:03 lot of shots at goal seeing what works
+00:08:05 and whatever works just run with it
+00:08:07 right now with Monty where it's
+00:08:08 currently at is stable it's been
+00:08:10 hovering around the mid to high $1,000
+00:08:13 Mr like $15 to $1,800 a month of
+00:08:15 recuring Revenue but we haven't seen a
+00:08:16 lot of growth there and I think there
+00:08:18 was a period of time where myself and my
+00:08:20 co-founder Andrew we got super stressed
+00:08:22 about like putting all of our eggs in
+00:08:23 this one basket like oh my gosh why is
+00:08:25 this not working please work please work
+00:08:27 and I think for us at least for the
+00:08:29 person personalities of myself and my
+00:08:30 co-founder think we do a lot better when
+00:08:32 we are focusing on a lot of different
+00:08:34 things and by working on the second SAS
+00:08:36 tool it helps us feel less pressure to
+00:08:38 make sure Monty does well it makes it
+00:08:40 feel like our eggs are not all in on one
+00:08:42 basket and we can kind of split our time
+00:08:44 between the two and also my cofounder
+00:08:45 now we have a bit of an ADHD brain where
+00:08:47 we're always thinking about other ideas
+00:08:49 like oh what if we did that what if we
+00:08:50 did this and I think by working on these
+00:08:51 two products at once it help kind of
+00:08:53 satisfied to itch for us just be more
+00:08:54 mentally stimulated I've always being a
+00:08:56 jack of all trades and master of none
+00:08:58 I'm not that type of person personality
+00:09:00 and I know myself that I'm not that type
+00:09:01 of person to go all in on one thing I
+00:09:03 like to have a lot of variety in what
+00:09:04 I'm doing now there's a very strong
+00:09:06 likelihood that Monty will never
+00:09:07 actually blow up and really grow into
+00:09:09 the really really big business that it's
+00:09:11 ever going to be and it might be stuck
+00:09:12 forever at $1,500 to $2,000 a monthly
+00:09:15 recurring Revenue which honestly I'm
+00:09:17 okay with because I think with perfect
+00:09:18 interview right now the way that early
+00:09:20 metrics are showing both in terms of the
+00:09:22 customer the user acquisition that we
+00:09:24 have as well as some better signals of
+00:09:26 marketing that we're also seeing as well
+00:09:28 there's a very likely scenario that
+00:09:29 perfect interview becomes a much bigger
+00:09:31 business than Monty but at the end of
+00:09:33 the day our strategy is just to take a
+00:09:34 lot of shots at goal and see what works
+00:09:36 rather than trying to will a business
+00:09:38 into existence that's our style at least
+00:09:40 I think it's very possible and it could
+00:09:42 definitely work because there are lots
+00:09:43 of other entrepreneurs out there that do
+00:09:45 the same thing of taking more shots at
+00:09:46 goal rather than forcing a business into
+00:09:48 existence and it's kind of just a way
+00:09:50 that we want to try running our business
+00:09:51 and there's no other way that we would
+00:09:53 rather do it so really it's up to you to
+00:09:54 figure out how you want to run your
+00:09:55 business how you want to build your apps
+00:09:57 how you want to make money on the
+00:09:58 internet that's a quick overview of the
+00:10:00 second stash product that I built
+00:10:01 perfect interview. a excited to share
+00:10:03 more updates we continue building and
+00:10:05 growing it thanks for watching and I
+00:10:06 will see you in the next one peace

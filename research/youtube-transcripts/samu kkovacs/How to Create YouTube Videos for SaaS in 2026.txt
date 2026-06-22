@@ -1,0 +1,293 @@
+00:00:00 95% of SaaS companies use YouTube
+00:00:02 completely wrong. I know this because at
+00:00:04 my agency KS Media, we are actively
+00:00:07 managing dozens of SaaS YouTube
+00:00:09 channels. And what I'm seeing across the
+00:00:11 industry is that most SaaS companies
+00:00:13 treat YouTube as a checkbox exercise and
+00:00:15 upload videos without any strategy or
+00:00:17 optimization. So, I wanted to make this
+00:00:19 video to break down the full process we
+00:00:21 use to create YouTube videos for
+00:00:23 software companies that actually
+00:00:24 generate pipeline. It's exactly what we
+00:00:26 did to take our client Adam Robinson
+00:00:28 from 200 views per video to over 20,000
+00:00:31 views per video and over 100 sign-ups
+00:00:33 for his SaaS or B2B. Or how we helped
+00:00:36 another SaaS company Coko AI generate
+00:00:38 over $250,000
+00:00:40 in pipeline from just our first five
+00:00:42 YouTube [music] videos together. Step
+00:00:43 one is selecting the topic. Because the
+00:00:45 first thing you need to figure out is
+00:00:47 what video to actually make.
+00:00:48 Unfortunately, I've seen too many SaaS
+00:00:50 companies just go to ChatGPT and say
+00:00:53 something like, "Hey, my company does
+00:00:55 XYZ. Give me five good YouTube video
+00:00:57 ideas." or something like that. But if
+00:00:58 you're actually serious about getting
+00:01:00 results from YouTube, obviously, this is
+00:01:01 not the right way to come up with video
+00:01:03 ideas. So, here's how to do it right. We
+00:01:05 use a two-step [music] process and step
+00:01:07 one there is breaking down your product
+00:01:09 into problem categories. So, think about
+00:01:12 every pain point that your software
+00:01:13 solves. So, let's say if your SaaS helps
+00:01:15 with outbound sales, these buckets might
+00:01:17 be cold email, LinkedIn outreach,
+00:01:20 sequencing, list building, all of that
+00:01:22 stuff. Each of these buckets is a
+00:01:23 category of video that you can make. Do
+00:01:25 this and you'll immediately have 10 to
+00:01:28 15 quality video ideas that are exactly
+00:01:30 tied to what you're selling. Now, the
+00:01:32 second step is what most SaaS companies
+00:01:33 don't think about, which is actually
+00:01:35 validating these ideas. For this, go to
+00:01:37 YouTube and search up the topics you're
+00:01:38 considering. If you find other videos on
+00:01:40 the topic getting views, getting
+00:01:42 traction, then that's a good sign that
+00:01:44 there's already demand for a video like
+00:01:46 that. But if you find nothing or maybe
+00:01:48 just a couple of videos with very low
+00:01:50 amounts of views and you're in a niche
+00:01:52 that has a decent demand, then this just
+00:01:53 means that that specific topic is not
+00:01:55 what you should prioritize. Because the
+00:01:57 goal is not to generate demand from
+00:01:59 nothing, the goal is to find what your
+00:02:01 ICP is already searching for and is
+00:02:03 looking for on YouTube and just position
+00:02:05 your content there. This way you serve
+00:02:07 that already existing demand. Now, one
+00:02:09 more thing to also look at here is what
+00:02:11 your ICP is already asking you. What
+00:02:13 questions keep coming up on sales calls,
+00:02:15 what are they commenting under your
+00:02:16 LinkedIn posts, what are the support
+00:02:18 tickets that you're getting? Those are
+00:02:20 all validated topics because real people
+00:02:22 in your market are already asking about
+00:02:25 them. By the way, if at any point of
+00:02:26 this video you want us to handle this
+00:02:28 entire process for you, then you can
+00:02:30 click the first link in the description
+00:02:31 and book a free call with me. Now, let's
+00:02:33 continue. Step two is packaging. This is
+00:02:36 what determines whether people actually
+00:02:37 click on your video. You could have the
+00:02:39 best content in the world, but if your
+00:02:41 thumbnail and title don't get the click,
+00:02:43 then it doesn't matter. Most SaaS
+00:02:45 companies try to get creative here and
+00:02:47 create thumbnails that are unique or
+00:02:49 create titles that nobody has ever seen,
+00:02:52 but this is just the fastest way to
+00:02:53 create videos that don't get any clicks.
+00:02:55 Instead, we follow a very simple system.
+00:02:57 First, search your topic on YouTube
+00:02:59 before you write your title. This way
+00:03:01 you can look at what titles the best
+00:03:02 performing videos are using. Let's say
+00:03:04 your topic is SaaS onboarding and when
+00:03:05 you search it up on YouTube, the best
+00:03:07 performing video has a title like the
+00:03:09 perfect SaaS onboarding flow in 2026.
+00:03:12 Now you know that that specific title
+00:03:13 structure works because that's the best
+00:03:15 performing video in that whole space.
+00:03:16 And every topic has title formats like
+00:03:18 this that already perform. So, you want
+00:03:20 to find them and use them. For
+00:03:21 thumbnails, the same rule applies. Look
+00:03:24 at the thumbnails that are already
+00:03:25 getting clicks in that specific topic
+00:03:27 and see what they have in common. Maybe
+00:03:28 that will be a specific text, a specific
+00:03:30 facial expression, a specific format,
+00:03:33 let's say before and after or a
+00:03:34 comparison. You want to find that
+00:03:36 pattern and build your thumbnail around
+00:03:38 that. The rule I always tell my clients
+00:03:40 is copy the wrapper, but never copy the
+00:03:43 content because you need a proven
+00:03:45 packaging to get people to click, but
+00:03:47 then you need unique and deep valuable
+00:03:49 content to get them to trust you and
+00:03:52 eventually from you. Step three is your
+00:03:54 script. Here, your goal is simple.
+00:03:56 Structure the video so people watch it
+00:03:57 all the way through and take action at
+00:03:59 the end. The structure we use across all
+00:04:02 of our clients' channels looks like
+00:04:03 this. First, we start with the hook,
+00:04:05 which is around the first 30 to 60
+00:04:07 seconds of the video. Here, you have
+00:04:09 about 7 seconds before someone decides
+00:04:11 whether to keep watching or click away
+00:04:13 from your video. So, you shouldn't start
+00:04:14 with something like, "Hey guys, my name
+00:04:16 is XYZ." or introducing yourself. The
+00:04:18 only thing you want to do here very
+00:04:20 quickly is answer three questions. First
+00:04:22 of all, what the video is about. Second,
+00:04:24 why should people keep watching? And
+00:04:26 third, why are you qualified to talk
+00:04:28 about this? So, your authority
+00:04:30 statement. That last one is usually what
+00:04:32 most companies leave out, but it's
+00:04:34 probably the most important one. But,
+00:04:35 you don't have to overcomplicate this.
+00:04:37 For example, if you're helping B2B
+00:04:39 companies with SEO, [music] you can say
+00:04:41 something like, "I've helped over 20 B2B
+00:04:43 companies rank number one on Google."
+00:04:45 This just gives you authority, so people
+00:04:47 actually [music] listen to you. After
+00:04:48 the hook, there comes the body of the
+00:04:50 video, which is the 90% of the whole
+00:04:52 video, the meat of the video. Here, you
+00:04:54 always want to break down your topic
+00:04:56 into three to five sections, so it's a
+00:04:58 lot more digestible. Just like I'm doing
+00:05:00 now, in this video, I'm going through
+00:05:01 certain steps. This is to be able to
+00:05:02 deliver the information in a lot easier
+00:05:04 way. And here's the part that most SaaS
+00:05:06 companies are not good at. You want to
+00:05:08 [music] go deep. The generic
+00:05:09 surface-level advice that 50 other
+00:05:12 YouTube channels have covered is not
+00:05:14 going to be a trust switcher ICP. You
+00:05:15 want to share stuff like your actual
+00:05:17 numbers, your actual processes, real
+00:05:19 examples. That's what makes someone
+00:05:21 watching the video think, "They actually
+00:05:23 know what they're doing. I want to sign
+00:05:25 up with them." After the body, the last
+00:05:26 part is the call to action, because at
+00:05:28 the end of every video, you need a very
+00:05:30 clear step. For a SaaS company, this
+00:05:32 might be sign up for a free trial, book
+00:05:35 a free demo, or download that free
+00:05:36 resource. Also, a pro tip here is to not
+00:05:39 just include one call to action at the
+00:05:40 end of the video, but also include
+00:05:41 another one at around the 33% mark of
+00:05:44 the video. This should be short and
+00:05:46 soft, but we've seen that this can
+00:05:48 increase conversions because at that 33%
+00:05:50 mark of the video, there are a lot more
+00:05:52 people still watching than at the end.
+00:05:54 Step four is recording. I want to keep
+00:05:56 this section short because the recording
+00:05:57 setup matters a lot less than most
+00:05:59 people think. I've seen people obsess
+00:06:01 over cameras, lighting rings, and
+00:06:03 [music] studio setups before they've
+00:06:05 even figured out their content strategy.
+00:06:06 The truth is that if you nail the
+00:06:08 basics, that's already good enough. So,
+00:06:10 number one, audio quality over
+00:06:12 everything because bad audio will make
+00:06:14 people click off faster than anything
+00:06:16 else. But the good news is that even a
+00:06:17 cheap, [music] like $50, $100 microphone
+00:06:20 does the job perfectly. But if people
+00:06:22 can't hear you clearly, nothing else
+00:06:24 matters. Now, the second is good
+00:06:25 lighting. The easiest one is to just
+00:06:27 have good natural light coming from the
+00:06:29 front, so from the same direction as
+00:06:30 your camera. And if you don't have that,
+00:06:32 you can buy either a ring light or a
+00:06:34 softbox. The third is to keep your
+00:06:36 energy up. You always want to talk the
+00:06:38 way you would explain something to a
+00:06:39 client on a sales call, for example. You
+00:06:41 want to make it casual, conversational,
+00:06:43 and just overall high energy. And the
+00:06:45 last tip here is to batch your
+00:06:46 recordings. The most efficient approach
+00:06:48 is to record multiple videos in one
+00:06:50 session. You set it up once, you record
+00:06:52 three to four videos back-to-back, and
+00:06:53 that's it. That's how our clients stay
+00:06:55 consistent with YouTube with only two to
+00:06:57 four hours per month. Step five is
+00:06:58 production. Now, for producing YouTube
+00:07:00 videos as a SaaS company, you don't need
+00:07:02 Mr. Beast-style editing, explosions
+00:07:05 everywhere, fast-paced hard cuts, loud
+00:07:07 music. That works for Mr. Beast because
+00:07:09 his audience wants entertainment, but
+00:07:11 your audience is very, very different.
+00:07:13 They are usually professionals who are
+00:07:14 watching because they want to solve a
+00:07:16 specific problem. They don't need to be
+00:07:18 entertained, they need the information
+00:07:19 delivered clearly. So, keep it clean,
+00:07:21 keep it professional, and make sure that
+00:07:23 nothing pulls away from what you're
+00:07:25 explaining. It should only complement
+00:07:27 it.
+00:07:27 >> [music]
+00:07:27 >> Step six is distribution. Uploading to
+00:07:29 YouTube and hoping the algorithm picks
+00:07:31 it up is not strategy, especially not in
+00:07:33 the first couple of months. Sure, the
+00:07:34 goal long-term is absolutely organic
+00:07:36 traction, which means your video's
+00:07:38 ranking in YouTube search, getting
+00:07:40 recommended, and just compounding over
+00:07:42 time organically. But, in the short
+00:07:43 term, you need to give each video a push
+00:07:46 so you can fast-track the progress in
+00:07:47 that initial period. So, here's how we
+00:07:49 do that for our clients. First is to
+00:07:51 post just a native post on LinkedIn when
+00:07:54 the video goes live. Because LinkedIn is
+00:07:56 where your B2B ICP already is. So, what
+00:07:58 we do is we just write a LinkedIn text
+00:08:01 post that is optimized for LinkedIn
+00:08:02 specifically and makes people interested
+00:08:04 in wanting to watch the video. And at
+00:08:06 the end of that post, we link the
+00:08:08 YouTube video. This drives your audience
+00:08:10 existing audience and a percentage of
+00:08:12 those people will stay. And this also
+00:08:14 gives data to YouTube about the type of
+00:08:16 people your videos are for. So, this is
+00:08:18 very important to do and we recommend
+00:08:19 all of our clients to do it. Then you
+00:08:21 can do the same type of promotion to
+00:08:22 your email list if you have one as well.
+00:08:24 And lastly, [music] embed it in relevant
+00:08:26 places. If the video topic is something
+00:08:28 your sales team talks a lot about in
+00:08:30 calls, you can add it to your sales
+00:08:31 sequence. If it's relevant to a blog
+00:08:33 post or a landing page, embed it [music]
+00:08:35 there. Every place your ICP might find
+00:08:38 that video valuable, you should put it
+00:08:39 out there. This way you're squeezing a
+00:08:41 lot more juice out of the YouTube videos
+00:08:42 that you're creating. Now, if you want a
+00:08:44 team that has done this for dozens of
+00:08:46 SaaS companies already to just go in and
+00:08:48 handle this entire process for you, then
+00:08:51 you can book a free call with me using
+00:08:52 the first link in the description. We
+00:08:54 will talk about where you are and what
+00:08:55 this process would look like for your
+00:08:56 company. Again, you can book a call
+00:08:58 completely for free by clicking the
+00:08:59 first link below. And if you want to see
+00:09:01 how we had a SaaS company generate over
+00:09:03 $250,000
+00:09:05 in pipeline in just 2 months using
+00:09:07 YouTube, then watch this video next.
